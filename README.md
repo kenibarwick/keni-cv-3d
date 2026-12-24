@@ -4,7 +4,9 @@ Thrucom-TMBBM
 
 A static site. Scrolling flies a Piper PA-28 through each role. There is no build step.
 
-- `index.html`: content, styles and the three.js scene. Roles are in the `J` array.
+- `index.html`: content and styles. Roles are in the `J` array.
+- `scene.js`: the 3D flight: terrain, foliage, water, clouds, aircraft, landmarks, HDR film pipeline.
+  It lowers its own resolution, then shadows, if a device can't hold about 30 frames a second.
 - `assets/`: photo and a self-hosted copy of three.js r128 (MIT).
 
 Run locally: `python3 -m http.server`, then open http://localhost:8000
